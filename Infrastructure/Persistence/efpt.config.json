@@ -1,0 +1,94 @@
+﻿{
+   "CodeGenerationMode": 6,
+   "ContextClassName": "DjangoNeureaTestContext",
+   "ContextNamespace": null,
+   "FilterSchemas": false,
+   "IncludeConnectionString": false,
+   "IrregularWords": null,
+   "MinimumProductVersion": "2.6.1465",
+   "ModelNamespace": null,
+   "OutputContextPath": null,
+   "OutputPath": "DjangoModels",
+   "PluralRules": null,
+   "PreserveCasingWithRegex": true,
+   "ProjectRootNamespace": "Persistence",
+   "Schemas": null,
+   "SelectedHandlebarsLanguage": 2,
+   "SelectedToBeGenerated": 0,
+   "SingularRules": null,
+   "T4TemplatePath": null,
+   "Tables": [
+      {
+         "Name": "[dbo].[api_availabilityslot]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[api_blogpost]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[api_medicine]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[api_moodlog]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[api_patientprofile]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[api_patienttherapist]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[api_payment]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[api_report]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[api_session]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[api_therapistprofile]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[api_user]",
+         "ObjectType": 0
+      }
+   ],
+   "UiHint": null,
+   "UncountableWords": null,
+   "UseAsyncStoredProcedureCalls": true,
+   "UseBoolPropertiesWithoutDefaultSql": false,
+   "UseDatabaseNames": false,
+   "UseDatabaseNamesForRoutines": true,
+   "UseDateOnlyTimeOnly": true,
+   "UseDbContextSplitting": false,
+   "UseDecimalDataAnnotationForSprocResult": true,
+   "UseFluentApiOnly": false,
+   "UseHandleBars": false,
+   "UseHierarchyId": false,
+   "UseInflector": true,
+   "UseInternalAccessModifiersForSprocsAndFunctions": false,
+   "UseLegacyPluralizer": false,
+   "UseManyToManyEntity": false,
+   "UseNoDefaultConstructor": false,
+   "UseNoNavigations": false,
+   "UseNoObjectFilter": false,
+   "UseNodaTime": false,
+   "UseNullableReferences": false,
+   "UsePrefixNavigationNaming": false,
+   "UseSchemaFolders": false,
+   "UseSchemaNamespaces": false,
+   "UseSpatial": false,
+   "UseT4": false,
+   "UseT4Split": false,
+   "UseTypedTvpParameters": true
+}
